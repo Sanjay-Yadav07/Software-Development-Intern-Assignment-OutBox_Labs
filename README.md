@@ -6,18 +6,6 @@ Powered by **Express.js**, **TypeScript**, **BullMQ**, **Redis**, **Prisma ORM**
 
 ---
 
-## Submission & GitHub Repository Setup
-
-### Granting Collaborator Access
-1. Create a **Private GitHub Repository** (e.g. `reachinbox-email-scheduler`).
-2. Go to **Settings** > **Collaborators** > **Add People**.
-3. Add collaborators:
-   - `Mitrajit`
-   - `Yadav036`
-
-
----
-
 ##  Architecture Overview & Implementation Details
 
 ```
@@ -197,33 +185,6 @@ docker-compose up --build
 ```
 - Frontend: `http://localhost:5173`
 - Backend API: `http://localhost:5000/health`
-
----
-
-## 🎥 5-Minute Video Demo Script Guidelines
-
-When recording your video demo (max 5 minutes):
-
-1. **Part 1: Scheduled Email Creation (0:00 - 1:30)**
-   - Open `http://localhost:5173/` and log in via Instant Demo Access or Google Login.
-   - Click **COMPOSE** in the sidebar.
-   - Click **+ Upload Lead CSV** (or paste email addresses) and highlight the detected email count.
-   - Set **Delay between emails** to `2s` and **Hourly Limit** to `200`.
-   - Click **Schedule** and show the toast notification.
-
-2. **Part 2: Dashboard Navigation & Ethereal Email Preview (1:30 - 3:00)**
-   - Show the **Scheduled** tab with queued email tags.
-   - Show the **Sent** tab after dispatches complete.
-   - Click **"View Email"** on a sent email to open the Ethereal Email preview page in a new tab.
-   - Click an email row to display the **Email Detail Modal** with yellow pending banner and body preview.
-
-3. **Part 3: Server Restart Resilience Demo (3:00 - 5:00)**
-   - Schedule a batch of emails.
-   - Open your terminal and **stop the backend server process** (`Ctrl + C`).
-   - Show that data remains persisted in SQLite/PostgreSQL.
-   - **Restart the backend server** (`npm run dev`).
-   - Observe the backend startup log: `[Recovery] Running server restart recovery scan... Found pending jobs`.
-   - Show that scheduled emails resume cleanly without data loss or duplicate sends.
 
 ---
 
